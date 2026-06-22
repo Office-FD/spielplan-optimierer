@@ -1,5 +1,5 @@
 ortools>=9.15.6755,<10
-numpy>=2.4.6,<3
+numpy>=2.5.0,<3
 pandas>=3.0.3,<4
 openpyxl>=3.1,<4
 requests>=2.34.2,<3
